@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=noysjubileeyuuxs&color=red&style=flat-square"alt="profile views" />
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=noysjubileeyuuxs&color=yellow&style=flat-square"alt="profile views" />
 
 
 rivals usr is ' sweetmrswagner ' !! ♥️
@@ -6,9 +6,9 @@ rivals usr is ' sweetmrswagner ' !! ♥️
 
 
 
-ok sorry for changing this again, dw everything else on my phone is bucky 🥹
+ok sorry for changing this again guys.
 
-<img width="736" height="414" alt="1000032385" src="https://github.com/user-attachments/assets/2a6d84fd-b155-4853-8b9a-06f64170000f" />
+![1000033144](https://github.com/user-attachments/assets/d72232af-8316-4a7e-a345-036dd7a8a0d5)
 
 
 
